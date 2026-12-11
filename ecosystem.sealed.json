@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-legal-import-validator",
+  "iv": "ofvexesZUKa0IxCi",
+  "authTag": "nYYPbOkdiKkeZdsAGSrEtw",
+  "ciphertext": "-ZoPWvStifSizE2sZRFx20hU6rssPJ4o0Qw7Xvuf18tQ_wY2usqtwEs-y4etGJSb0sU0o3FCwMzLOSlXEs7QKA5lioQijs8od1kF0GBD6Kn1KPFK9a2UPbPt6JrsO5JsRO66YD91h-e4ncXEq0VeHNIA_xOgA3azh8LV3_-ob8vvfm2f-pX7d07ZCw863ChJ61nBCW1aGdkDREwwap10cCgB1zt7KesApIJVKIUpNBLZEf-C9GhrhlmCLjYZZTrbFXHYpAFruQDIxxLzUEYh9jEyLAenRd8_rg1M3BUpKqDhcsO-XVvjSazvh5Do6DmfTQ6hlYErtsR-6AaNPg-CiYHNQSbA0bb1tFZPjH7tPaY460WNcN7RejZAFJWs6Gp_fbMQXAo18oLICBr60kjga3JAbOhDsKD1FZwSb3pO8aYl9VoFPxDd5i0mvz85HCN2qK0yyQA4tYqlh7utCSAptkQaHGZIZq2WVxGDIe0boLrjXM9jEhgIXejOl6mA9H9-GjR4G0jo55O_cAeFe0xx9YyykftL5L_KpkY5Knjft2Dt2fFir9KnFFDiuGKCZ5EIjbCsPIpSFYM4CFrEXlMS0PVlmzjEkiA7ZlYwSy1MMft8IesLSDwJBRbTiGRKN64pqBrcApQiQ1A5szPq1VTpTji741pBoNfHRse0B_K1jUFd2Bl4UGtc42D5Epl26Zn-78KWWycYTjJXpFvPThMAqWtqIIAmTYIb_xMJgUxJqkCk01GjoJUANaCJsHTh4MqNCv-vNA",
+  "encryptedAt": "2026-12-11T08:54:38.094Z"
+}
