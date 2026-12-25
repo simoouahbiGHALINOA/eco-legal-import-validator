@@ -1,5 +1,5 @@
 {
-  "name": "eco-legal-import-validator",
+  "name": "@eco/legal-import-validator",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
